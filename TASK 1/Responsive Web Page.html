@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pc Kinyanjui Technical Training Institute</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        header { background: #004080; color: #fff; padding: 1rem; text-align: center; }
+        .logo { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+        nav { background: #333; }
+        nav ul { display: flex; justify-content: center; list-style: none; }
+        nav ul li a { display: block; padding: 1rem; color: #fff; text-decoration: none; }
+        nav ul li a:hover { background: #575757; }
+        main { padding: 2rem; max-width: 1200px; margin: auto; }
+        .welcome { text-align: center; margin-bottom: 2rem; }
+        .courses h3 { text-align: center; margin-bottom: 1rem; }
+        .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .course { background: #f4f4f4; padding: 1.5rem; border-radius: 5px; }
+        footer { background: #333; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
+        .social a { color: #fff; text-decoration: none; margin: 0 0.5rem; }
+        @media (max-width: 600px) {
+            nav ul { flex-direction: column; text-align: center; }
+            .logo { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images.jpeg" alt=" Institute Logo" height="50">
+            <h1>Pc Kinyanjui Technical Training Institute</h1>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Admission</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="welcome">
+            <h2>Welcome to Our Institute</h2>
+            <p>Empowering students with practical skills for a brighter future.</p>
+        </section>
+        <section class="courses">
+            <h3>Our Popular Courses</h3>
+            <div class="course-grid">
+                <div class="course">
+                    <h4>Web Development</h4>
+                    <p>Learn HTML, CSS, JavaScript, and PHP to build dynamic websites.</p>
+                </div>
+                <div class="course">
+                    <h4>Data Science</h4>
+                    <p>Master Python, statistics, and machine learning for data-driven decisions.</p>
+                </div>
+                <div class="course">
+                    <h4>Cyber Security</h4>
+                    <p>Understand network security, ethical hacking, and risk management.</p>
+                </div>
+            <div class="course">
+            <h5>Computer Programming</h5>
+            <p>Understand programming languages,create mobile applications, and demonstrating data structure and algorithims.</p>
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="social">
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">LinkedIn</a> |
+            <a href="#">Instagram</a>
+        </div>
+        <p>&copy; 2026 Pc Kinyanjui Technical Training Institute</p>
+    </footer>
+</body>
+</html>
